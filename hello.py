@@ -1,5 +1,5 @@
 def greet(name):
-    # Say hello to somone
+    # Say hello to someone
     return f"Hello, {name}!"
 
 def main():
